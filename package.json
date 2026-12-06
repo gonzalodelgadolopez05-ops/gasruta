@@ -1,0 +1,12 @@
+{
+  "name": "gasruta-servidor",
+  "version": "1.0.0",
+  "description": "Servidor de precios de gasolineras de GasRuta",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
